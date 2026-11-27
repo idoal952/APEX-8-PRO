@@ -1,0 +1,27 @@
+
+# macOS
+.DS_Store
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Verilator generated files
+obj_dir/
+build/
+
+# Simulation waveforms
+results/waveforms/
+
+# Downloaded external standard-cell libraries
+synthesis/lib/
+
+# Generated physical-design runs
+physical_design/runs/
+
+# Generated physical-design runs
+physical_design/runs/
