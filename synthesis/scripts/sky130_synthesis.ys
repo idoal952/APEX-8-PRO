@@ -1,0 +1,18 @@
+read_verilog -sv rtl/mac_datapath.sv rtl/mac_accumulator.sv rtl/apex8_top.sv
+hierarchy -check -top apex8_top
+
+flatten -noscopeinfo
+synth -top apex8_top -noabc
+check -assert -nolatches
+
+dffunmap
+dfflibmap -liberty synthesis/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synthesis/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use sky130_fd_sc_hd__lpflow_* -dont_use sky130_fd_sc_hd__probe*
+clean
+
+read_liberty -lib -ignore_miss_func synthesis/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+hierarchy -check -top apex8_top
+check -assert -mapped -nolatches
+stat -liberty synthesis/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+write_verilog -noattr -noexpr synthesis/netlists/apex8_sky130.v

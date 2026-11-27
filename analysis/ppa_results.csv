@@ -1,0 +1,4 @@
+variant,clock_period_ns,die_area_um2,core_area_um2,standard_cell_area_excluding_fill_um2,wirelength_um,via_count,worst_setup_slack_ns,worst_hold_slack_ns,max_slew_violations_in_any_corner,magic_drc_errors,klayout_drc_errors,lvs_errors
+baseline,50,40000,33344.5,9072.45,17263,5027,24.899450317462733,0.12029272363139751,219,0,0,0
+slow_corner_and_buffer_exclusion,50,40000,33344.5,8655.8,17321,5156,26.748504612810265,0.05899114697032896,11,0,0,0
+final_post_grt_repair,50,40000,33344.5,8657.05,17310,5156,27.353455386075073,0.05899098043687055,0,0,0,0

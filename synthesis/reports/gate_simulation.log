@@ -1,0 +1,37 @@
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/Library/Frameworks/Python.framework/Versions/3.14/Python'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:234  in gpi_load_users                  Running entry func 'initialize' from loaded library '.venv/lib/python3.14/site-packages/cocotb/simulator.cpython-314-darwin.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:115  in initialize                      Using Python 3.14.6 interpreter at .venv/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 20261117
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from .venv/lib/python3.14/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Verilator version 5.054 2026-11-01
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test_week4_cocotb.randomized_mac_verification (1/1)
+     0.00ns INFO     cocotb.apex8_top                   APEX-8 Week 4 verification started
+     0.00ns INFO     cocotb.apex8_top                   Random seed: 20261117
+  2152.00ns INFO     cocotb.apex8_top                   Directed arithmetic tests passed
+  4152.00ns INFO     cocotb.apex8_top                   Random cycles completed: 500/3000
+  6152.00ns INFO     cocotb.apex8_top                   Random cycles completed: 1000/3000
+  8152.00ns INFO     cocotb.apex8_top                   Random cycles completed: 1500/3000
+ 10152.00ns INFO     cocotb.apex8_top                   Random cycles completed: 2000/3000
+ 12152.00ns INFO     cocotb.apex8_top                   Random cycles completed: 2500/3000
+ 14152.00ns INFO     cocotb.apex8_top                   Random cycles completed: 3000/3000
+ 14156.00ns INFO     cocotb.apex8_top                   --------------------------------
+ 14156.00ns INFO     cocotb.apex8_top                   PASS: APEX-8 Week 4 cocotb
+ 14156.00ns INFO     cocotb.apex8_top                   Seed: 20261117
+ 14156.00ns INFO     cocotb.apex8_top                   Cycles checked: 3539
+ 14156.00ns INFO     cocotb.apex8_top                   Randomized inputs accepted: 2111
+ 14156.00ns INFO     cocotb.apex8_top                   Total inputs accepted: 2626
+ 14156.00ns INFO     cocotb.apex8_top                   Total outputs delivered: 2614
+ 14156.00ns INFO     cocotb.apex8_top                   Discarded by reset: 12
+ 14156.00ns INFO     cocotb.apex8_top                   Pending outputs: 0
+ 14156.00ns INFO     cocotb.apex8_top                   --------------------------------
+ 14156.00ns INFO     cocotb.regression                  test_week4_cocotb.randomized_mac_verification passed
+ 14156.00ns INFO     cocotb.regression                  *******************************************************************************************************
+                                                        ** TEST                                           STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        *******************************************************************************************************
+                                                        ** test_week4_cocotb.randomized_mac_verification   PASS       14156.00           0.07     195138.54  **
+                                                        *******************************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                               14156.00           0.07     194379.46  **
+                                                        *******************************************************************************************************
+- (null):0: Verilog $finish
